@@ -1,0 +1,10 @@
+'use client';
+import {useMemo,useState} from 'react';
+import Link from 'next/link';
+import {Search,ArrowUpRight,CalendarDays} from 'lucide-react';
+export default function BlogExplorer({articles}){
+ const [query,setQuery]=useState(''),[category,setCategory]=useState('All categories'),[sort,setSort]=useState('newest');
+ const categories=useMemo(()=>['All categories',...new Set(articles.map(a=>a.category))], [articles]);
+ const displayed=useMemo(()=>articles.filter(a=>(category==='All categories'||a.category===category)&&`${a.title} ${a.category}`.toLowerCase().includes(query.trim().toLowerCase())).sort((a,b)=>sort==='newest'?a.index-b.index:b.index-a.index),[articles,category,query,sort]);
+ return <section className="section" id="blog-directory"><div className="container"><div className="section-title"><span className="eyebrow">ARTICLE DIRECTORY</span><h2>Explore Every Industry Insight</h2><p>Find an article by topic, product category or keyword.</p></div><div className="directory-controls"><label className="directory-search"><Search size={19}/><input value={query} onChange={e=>setQuery(e.target.value)} placeholder="Search articles..." aria-label="Search articles"/></label><select value={category} onChange={e=>setCategory(e.target.value)} aria-label="Filter by category">{categories.map(c=><option key={c}>{c}</option>)}</select><select value={sort} onChange={e=>setSort(e.target.value)} aria-label="Sort articles"><option value="newest">Newest first</option><option value="oldest">Oldest first</option></select></div><p className="directory-count" role="status">Showing {displayed.length} of {articles.length} articles</p><div className="blog-directory-grid">{displayed.map(a=><article className="directory-card" key={a.slug}><span className="eyebrow">{a.category}</span><h3><Link href={a.href}>{a.title}</Link></h3><p><CalendarDays size={15}/> {a.date}</p><Link href={a.href} className="link-arrow">Read overview <ArrowUpRight size={16}/></Link></article>)}</div>{!displayed.length&&<div className="empty-results">No matching articles. Try another keyword or category.</div>}</div></section>
+}

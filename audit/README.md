@@ -1,0 +1,1 @@
+Captured archives inventoried: 72; unique canonical pages: 64. These archived files were inspected for route and layout inventory; original protected website content and photos are not redistributed in this Next.js project. Image counts are ZIP members, not verified rendered images.

@@ -1,0 +1,16 @@
+import fs from 'node:fs';
+import assert from 'node:assert/strict';
+const data = JSON.parse(fs.readFileSync('lib/site-data.json','utf8'));
+const guide = JSON.parse(fs.readFileSync('lib/article-guides.json','utf8'));
+const slugs = new Set(data.blogArticles.map(a=>a.slug));
+assert.equal(data.productGroups.length,8);
+assert.equal(data.productGroups.reduce((n,g)=>n+g.items.length,0),49);
+assert.equal(data.blogArticles.length,37);
+assert.equal(slugs.size,37);
+assert.equal(Object.keys(guide).length,37);
+assert.deepEqual(data.blogListingPages.map(p=>p.length),[10,10,10,7]);
+assert.equal(new Set(data.blogListingPages.flat()).size,37);
+for(const a of data.blogArticles) assert.ok(guide[a.slug]?.intro && guide[a.slug]?.questions?.length);
+const inventory=fs.readFileSync('audit/captured-pages.csv','utf8').trim().split(/\r?\n/);
+assert.equal(inventory.length-1,64);
+console.log('PASS: 64 captured non-article URLs, 37 unique articles, 4 original blog page groups and 8 x product catalogs');

@@ -1,0 +1,357 @@
+{
+  "productGroups": [
+    {
+      "name": "Wire Mesh",
+      "url": "wire-mesh.php",
+      "intro": "Precision woven wire mesh for industrial filtration, screening, protection and architectural applications.",
+      "items": [
+        "Stainless Steel Wire Mesh",
+        "Nickel Wire Mesh",
+        "Epoxy Coated Wire Mesh",
+        "Copper Wire Mesh",
+        "Aluminium Screen Mesh",
+        "Chicken Wire Mesh",
+        "Architectural Mesh"
+      ]
+    },
+    {
+      "name": "Knitted Mesh",
+      "url": "knitted-wire-mesh.php",
+      "intro": "Flexible knitted metal mesh components for separation, filtration and engineered industrial assemblies.",
+      "items": [
+        "Stainless Steel Knitted Wire Mesh",
+        "Knitted Column Packing",
+        "Multiwire Knitted Mesh",
+        "Compressed Wire Mesh",
+        "Copper Knitted Wire Mesh",
+        "Knitted Wire Mesh Gasket",
+        "Demister Pads",
+        "Knitted Wire Mesh Filters",
+        "Tinned Copper Flat Braid Mesh"
+      ]
+    },
+    {
+      "name": "Aggregate Screen",
+      "url": "aggregate-screen.php",
+      "intro": "Screening systems and components for aggregate processing, sorting and industrial separation.",
+      "items": [
+        "Plain Weave Screens",
+        "Self Cleaning Screen",
+        "Piano Wire Screen",
+        "Spare Parts"
+      ]
+    },
+    {
+      "name": "Welded Mesh",
+      "url": "welded-mesh.php",
+      "intro": "Rigid welded wire panels and fencing mesh built for demanding commercial and industrial use.",
+      "items": [
+        "Stainless Steel Welded Mesh",
+        "Hot Dipped Welded Mesh",
+        "Galvanized Welded Mesh",
+        "PVC Coated Welded Mesh",
+        "PVC Coated Welded Fence",
+        "Powder Coated Welded Mesh"
+      ]
+    },
+    {
+      "name": "Chain Link Fence",
+      "url": "chain-link-fence.php",
+      "intro": "Durable boundary fencing mesh for property, perimeter and infrastructure projects.",
+      "items": [
+        "PVC Coated Chain Link Fence",
+        "Hot Dipped Chain Link Fence",
+        "SS Chain Link Fence"
+      ]
+    },
+    {
+      "name": "Wire",
+      "url": "wire.php",
+      "intro": "Industrial wire options selected to meet project-specific material, coating and performance needs.",
+      "items": [
+        "Stainless Steel Wire",
+        "HD/GI Wire",
+        "Black Annealed Wire",
+        "PVC Coated Wire",
+        "PVC Barbed Wire",
+        "Concertina Wire",
+        "Binding Wire"
+      ]
+    },
+    {
+      "name": "Shade Net",
+      "url": "shade-net.php",
+      "intro": "Shade nets, screening fabrics and protective covers for agricultural, commercial and construction uses.",
+      "items": [
+        "Construction Shade Net",
+        "Commercial Shade Net",
+        "Green Shade Net",
+        "Agriculture Shade Net",
+        "Car Parking Shades",
+        "Privacy Screen Shade Net"
+      ]
+    },
+    {
+      "name": "Fasteners",
+      "url": "fasteners.php",
+      "intro": "Fastening components and connection solutions for varied fabrication and engineering needs.",
+      "items": [
+        "Bolts",
+        "Nuts",
+        "Washer",
+        "Screw",
+        "Hook & Eye Products",
+        "Rivets, Pin & Inserts",
+        "Heavy Load Attachments"
+      ]
+    }
+  ],
+  "blogArticles": [
+    {
+      "title": "A Complete Guide to Specifications for Wire Mesh",
+      "slug": "a-complete-guide-to-specifications-for-wire-mesh",
+      "url": "blog/a-complete-guide-to-specifications-for-wire-mesh/"
+    },
+    {
+      "title": "A Complete Guide to Welded Wire Mesh Specifications",
+      "slug": "a-complete-guide-to-welded-wire-mesh-specifications",
+      "url": "blog/a-complete-guide-to-welded-wire-mesh-specifications/"
+    },
+    {
+      "title": "Applications of Welded Mesh: A Comprehensive Guide",
+      "slug": "applications-of-welded-mesh-a-comprehensive-guide",
+      "url": "blog/applications-of-welded-mesh-a-comprehensive-guide/"
+    },
+    {
+      "title": "Top 10 Benefits of Installing Car Parking Shades",
+      "slug": "benefits-of-car-parking-shades",
+      "url": "blog/benefits-of-car-parking-shades/"
+    },
+    {
+      "title": "A Complete Guide to Examining the Benefits of Chain Link Fencing",
+      "slug": "benefits-of-chain-link-fencing",
+      "url": "blog/benefits-of-chain-link-fencing/"
+    },
+    {
+      "title": "Chain-Link Fence: Material and Manufacturing Guide",
+      "slug": "chain-link-fence-material-and-manufacturing-guide",
+      "url": "blog/chain-link-fence-material-and-manufacturing-guide/"
+    },
+    {
+      "title": "Chain Link Fence vs. Welded Wire Fence: A Detailed Comparison",
+      "slug": "chain-link-fence-vs-welded-wire-fence",
+      "url": "blog/chain-link-fence-vs-welded-wire-fence/"
+    },
+    {
+      "title": "Chicken Wire Mesh: Applications and Uses",
+      "slug": "chicken-wire-mesh-applications-and-uses",
+      "url": "blog/chicken-wire-mesh-applications-and-uses/"
+    },
+    {
+      "title": "Choosing the Best Wire Mesh for Petrochemical Engineering Applications",
+      "slug": "choosing-the-best-wire-mesh-for-petrochemical-engineering-applications",
+      "url": "blog/choosing-the-best-wire-mesh-for-petrochemical-engineering-applications/"
+    },
+    {
+      "title": "Comprehending fences covered with powder",
+      "slug": "comprehending-fences-covered-with-powder",
+      "url": "blog/comprehending-fences-covered-with-powder/"
+    },
+    {
+      "title": "Explore the Mighty Cyclone Fence: A Complete Guide",
+      "slug": "cyclone-fence-a-complete-guide",
+      "url": "blog/cyclone-fence-a-complete-guide/"
+    },
+    {
+      "title": "Demister Pads: Their Working, Application, Types, and Features",
+      "slug": "demister-pads-their-working-application-types-and-features",
+      "url": "blog/demister-pads-their-working-application-types-and-features/"
+    },
+    {
+      "title": "Green Net for Balcony: Everything You Need to Know",
+      "slug": "green-net-for-balcony",
+      "url": "blog/green-net-for-balcony/"
+    },
+    {
+      "title": "Green Net For Garden: A Comprehensive Guide",
+      "slug": "green-net-for-garden",
+      "url": "blog/green-net-for-garden/"
+    },
+    {
+      "title": "How Do You Calculate the Weight of the Wire Mesh? - SRK Metals",
+      "slug": "how-do-you-calculate-the-weight-of-the-wire-mesh",
+      "url": "blog/how-do-you-calculate-the-weight-of-the-wire-mesh/"
+    },
+    {
+      "title": "How Long Does a Welded Wire Fence Last? - SRK Metals",
+      "slug": "how-long-does-a-welded-wire-fence-last",
+      "url": "blog/how-long-does-a-welded-wire-fence-last/"
+    },
+    {
+      "title": "How to choose the best mosquito net for windows and doors - SRK Metals",
+      "slug": "how-to-choose-the-best-mosquito-net-for-windows-and-doors",
+      "url": "blog/how-to-choose-the-best-mosquito-net-for-windows-and-doors/"
+    },
+    {
+      "title": "Understanding Wire Mesh: Size, Strength, and Selection Criteria",
+      "slug": "how-to-choose-wire-mesh",
+      "url": "blog/how-to-choose-wire-mesh/"
+    },
+    {
+      "title": "How to Select the Ideal Wire Mesh for Shale Shaker Screen? - SRK Metals",
+      "slug": "how-to-select-the-ideal-wire-mesh-for-shale-shaker-screen",
+      "url": "blog/how-to-select-the-ideal-wire-mesh-for-shale-shaker-screen/"
+    },
+    {
+      "title": "Maximizing Aggregate Screening Efficiency: Strategizing for Leveraged Performance - SRK Metals",
+      "slug": "maximizing-aggregate-screening-efficiency-strategizing-for-leveraged-performance",
+      "url": "blog/maximizing-aggregate-screening-efficiency-strategizing-for-leveraged-performance/"
+    },
+    {
+      "title": "Metal Mesh: A Comprehensive Guide",
+      "slug": "metal-mesh",
+      "url": "blog/metal-mesh/"
+    },
+    {
+      "title": "Protecting Perimeters: Expertise in Anti-Climb Fences & Installation",
+      "slug": "protecting-perimeters-expertise-in-anti-climb-fences-and-installation",
+      "url": "blog/protecting-perimeters-expertise-in-anti-climb-fences-and-installation/"
+    },
+    {
+      "title": "Razor Wire vs. Barbed Wire: The Ultimate Security Fence Showdown",
+      "slug": "razor-wire-vs-barbed-wire",
+      "url": "blog/razor-wire-vs-barbed-wire/"
+    },
+    {
+      "title": "A Comprehensive Guide for the Security Fencing Solutions",
+      "slug": "security-fencing",
+      "url": "blog/security-fencing/"
+    },
+    {
+      "title": "What are Shade Net Houses? Its Benefits, Applications and Cost",
+      "slug": "shade-net-houses",
+      "url": "blog/shade-net-houses/"
+    },
+    {
+      "title": "Unraveling the Facts of Stainless Steel: Why It Resists Rust",
+      "slug": "stainless-steel-rust",
+      "url": "blog/stainless-steel-rust/"
+    },
+    {
+      "title": "Car Parking Shade Net - Tips and Recommendations - SRK Metals",
+      "slug": "tips-and-recommendations-for-selecting-the-perfect-car-parking-shade-net",
+      "url": "blog/tips-and-recommendations-for-selecting-the-perfect-car-parking-shade-net/"
+    },
+    {
+      "title": "Understanding Wire Mesh: Types, Sizes, Grades, and Applications",
+      "slug": "types-of-wire-mesh",
+      "url": "blog/types-of-wire-mesh/"
+    },
+    {
+      "title": "Demystifying Welded Wire Mesh Material: A Guide for Selection & Applications",
+      "slug": "welded-wire-mesh-material",
+      "url": "blog/welded-wire-mesh-material/"
+    },
+    {
+      "title": "Top 5 Types of Welded Wire Mesh & Their Applications You Must Know",
+      "slug": "welded-wire-mesh-types-and-applications",
+      "url": "blog/welded-wire-mesh-types-and-applications/"
+    },
+    {
+      "title": "How Do You Calculate the Weight of the Welded Wire Mesh?",
+      "slug": "welded-wire-mesh-weight",
+      "url": "blog/welded-wire-mesh-weight/"
+    },
+    {
+      "title": "What is Welded Wire Mesh and How to Read Its Sizes?",
+      "slug": "what-is-welded-wire-mesh-and-how-to-read-its-sizes",
+      "url": "blog/what-is-welded-wire-mesh-and-how-to-read-its-sizes/"
+    },
+    {
+      "title": "What is Welded Wire Mesh? And Its Benefits",
+      "slug": "what-is-welded-wire-mesh-and-its-benefits",
+      "url": "blog/what-is-welded-wire-mesh-and-its-benefits/"
+    },
+    {
+      "title": "Understanding Wire Cloth: Composition and Variants",
+      "slug": "wire-cloth",
+      "url": "blog/wire-cloth/"
+    },
+    {
+      "title": "Comprehending Wire Mesh: Size, Dimensions, and Selection Standards",
+      "slug": "wire-mesh-size-dimensions-and-selection-standards",
+      "url": "blog/wire-mesh-size-dimensions-and-selection-standards/"
+    },
+    {
+      "title": "Comprehensive Guide to Wire Mesh: Types, Uses, and Benefits in Construction",
+      "slug": "wire-mesh-types-uses-and-benefits-in-construction",
+      "url": "blog/wire-mesh-types-uses-and-benefits-in-construction/"
+    },
+    {
+      "title": "Woven vs. Welded Wire Mesh: Choosing the Right Option for Your Needs",
+      "slug": "woven-vs-welded-wire-mesh",
+      "url": "blog/woven-vs-welded-wire-mesh/"
+    }
+  ],
+  "blogListingPages": [
+    [
+      "wire-mesh-types-uses-and-benefits-in-construction",
+      "chain-link-fence-vs-welded-wire-fence",
+      "types-of-wire-mesh",
+      "maximizing-aggregate-screening-efficiency-strategizing-for-leveraged-performance",
+      "woven-vs-welded-wire-mesh",
+      "razor-wire-vs-barbed-wire",
+      "welded-wire-mesh-material",
+      "chain-link-fence-material-and-manufacturing-guide",
+      "security-fencing",
+      "demister-pads-their-working-application-types-and-features"
+    ],
+    [
+      "protecting-perimeters-expertise-in-anti-climb-fences-and-installation",
+      "how-do-you-calculate-the-weight-of-the-wire-mesh",
+      "a-complete-guide-to-welded-wire-mesh-specifications",
+      "a-complete-guide-to-specifications-for-wire-mesh",
+      "wire-mesh-size-dimensions-and-selection-standards",
+      "comprehending-fences-covered-with-powder",
+      "benefits-of-chain-link-fencing",
+      "how-to-choose-wire-mesh",
+      "what-is-welded-wire-mesh-and-its-benefits",
+      "metal-mesh"
+    ],
+    [
+      "wire-cloth",
+      "stainless-steel-rust",
+      "cyclone-fence-a-complete-guide",
+      "how-to-select-the-ideal-wire-mesh-for-shale-shaker-screen",
+      "chicken-wire-mesh-applications-and-uses",
+      "green-net-for-garden",
+      "green-net-for-balcony",
+      "welded-wire-mesh-weight",
+      "welded-wire-mesh-types-and-applications",
+      "benefits-of-car-parking-shades"
+    ],
+    [
+      "shade-net-houses",
+      "applications-of-welded-mesh-a-comprehensive-guide",
+      "how-long-does-a-welded-wire-fence-last",
+      "what-is-welded-wire-mesh-and-how-to-read-its-sizes",
+      "how-to-choose-the-best-mosquito-net-for-windows-and-doors",
+      "choosing-the-best-wire-mesh-for-petrochemical-engineering-applications",
+      "tips-and-recommendations-for-selecting-the-perfect-car-parking-shade-net"
+    ]
+  ],
+  "industries": [
+    "Automotive",
+    "Oil & Gas",
+    "Mining",
+    "Medical",
+    "Marine",
+    "Filtration",
+    "Electronics & Telecom",
+    "Aerospace",
+    "Animal Enclosures",
+    "Agriculture",
+    "Landscaping",
+    "Construction"
+  ]
+}
